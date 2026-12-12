@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.env
+results/
+runs/
+outputs/
+checkpoints/
+data/
+*.safetensors
+*.pt
+*.pth
+*.zip
+*.mp4
+*.parquet
+.DS_Store
