@@ -1,0 +1,13 @@
+# Core package versions recorded by the GPU experiment (Python 3.11, CUDA build 12.6).
+# Constraints for the legacy environment, not a complete lockfile.
+datasets==3.1.0
+diffusers==0.32.2
+draccus==0.11.6
+gym-pusht==0.1.8
+gymnasium==0.29.1
+numpy==2.0.2
+pymunk==6.11.1
+safetensors==0.4.5
+scipy==1.13.1
+torch==2.7.1
+torchvision==0.22.1
